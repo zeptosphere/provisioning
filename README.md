@@ -17,3 +17,9 @@ Private, and empty apart from this note. No licence has been chosen; nothing her
 
 The mixer exists as a single file inside another tool — `zs1/tools/carbonator/mixer.js`, with `MIXER.md` beside it —
 and has to be separated and given a command of its own before it can be released from here.
+
+## Superseded, in part
+
+The tool that was the Mixer now lives in [zeptosphere/proteus](https://github.com/zeptosphere/proteus) as
+**Proteus**, version 1.0.0, and its scripts are `.proteus` files. The copy in `mixer/` here is the version it
+replaced; it is kept for history and is not maintained.
