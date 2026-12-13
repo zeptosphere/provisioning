@@ -1,0 +1,10 @@
+{
+  "name": "@zeptosphere/mixer",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "The mixer: deploys .mix scripts into a Morpheus entity server, idempotently.",
+  "bin": {
+    "mixer": "./mixer.js"
+  }
+}
