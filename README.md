@@ -15,7 +15,7 @@ The examples' application code (see `library`), or the server the scripts talk t
 
 Private, and empty apart from this note. No licence has been chosen; nothing here is published until that decision is recorded.
 
-The mixer exists as a single file inside another tool — `zs1/tools/carbonator/mixer.js`, with `MIXER.md` beside it —
+The mixer exists as a single file inside another tool, with `MIXER.md` beside it,
 and has to be separated and given a command of its own before it can be released from here.
 
 ## Superseded, in part
